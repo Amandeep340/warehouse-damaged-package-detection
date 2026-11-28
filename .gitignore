@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.venv/
+venv/
+env/
+
+# Java build artifacts
+java_core/bin/
+java_core/target/
+*.class
+
+# C++ build artifacts
+cpp_core/build/
+cpp_core/bin/
+*.o
+*.obj
+
+# Intermediate/debug training runs (saving ~90MB)
+runs/detect/runs/train/my_first_train_run/
+runs/detect/runs/train/test_run/
+
+# Editor / OS artifacts
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.tmp
+*.log

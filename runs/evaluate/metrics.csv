@@ -1,0 +1,17 @@
+category,item,value
+overall,mAP@50,0.04191170960187354
+overall,mAP@50-95,0.03478342359914015
+overall,precision,0.03505764791572462
+overall,recall,0.36
+latency,preprocess_ms,1.9041000000470376
+latency,inference_ms,104.62223999993512
+latency,postprocess_ms,24.923800000033225
+latency,total_latency_ms,131.45014000001538
+latency,throughput_fps,7.607447203935142
+class_intact_package,metrics,"P=0.081, R=0.800, mAP50=0.110"
+class_damaged_package,metrics,"P=0.000, R=0.000, mAP50=0.000"
+class_torn,metrics,"P=0.095, R=1.000, mAP50=0.100"
+class_wrinkle,metrics,"P=0.000, R=0.000, mAP50=0.000"
+class_dented_box,metrics,"P=0.000, R=0.000, mAP50=0.000"
+class_crushed_corner,metrics,"P=0.000, R=0.000, mAP50=0.000"
+class_open_seam,metrics,"P=0.000, R=0.000, mAP50=0.000"

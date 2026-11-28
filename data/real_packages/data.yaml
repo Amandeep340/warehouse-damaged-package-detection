@@ -1,0 +1,12 @@
+path: C:/Users/Amandeep/.gemini/antigravity/scratch/warehouse-package-damage-assessment/data/real_packages
+train: train/images
+val: valid/images
+test: test/images
+nc: 2
+names: ['damaged', 'not damaged']
+roboflow:
+  workspace: weapon-4pl1g
+  project: damage-box
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/weapon-4pl1g/damage-box/dataset/1

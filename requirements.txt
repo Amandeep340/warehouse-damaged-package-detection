@@ -1,0 +1,10 @@
+# Project 35: Warehouse Package Detection and Damage Assessment
+# Core dependencies
+ultralytics>=8.0.0
+roboflow>=1.1.0
+opencv-python-headless>=4.8.0
+pandas>=2.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+pillow>=10.0.0
+tqdm>=4.65.0

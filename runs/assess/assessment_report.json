@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "source_image": "samples\\test2.png",
+    "output_image": "runs\\assess\\assessed_test2.png",
+    "inference_latency_ms": 3828.88,
+    "total_packages_detected": 10,
+    "breakdown": {
+      "PASS": 9,
+      "MINOR WEAR": 0,
+      "CRITICAL - DIVERT": 1
+    },
+    "diversion_rate_pct": 10.0
+  },
+  "packages": [
+    {
+      "package_id": 1,
+      "package_bbox": [
+        1652.28,
+        373.09,
+        2013.74,
+        733.84
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 130397.76,
+      "dar_percent": 14.5,
+      "severity": "CRITICAL - DIVERT",
+      "action": "DIVERT TO REWORK STATION",
+      "color_hex": "#E61E1E",
+      "defect_count": 1,
+      "defects": [
+        {
+          "defect_id": 1,
+          "class_name": "crushed_tear",
+          "confidence": 0.88,
+          "bbox": [
+            1690.0,
+            479.0,
+            1793.0,
+            578.0
+          ],
+          "area_px": 18907.68,
+          "is_structural": true,
+          "containment_ratio": 1.0,
+          "individual_dar_pct": 14.5
+        }
+      ]
+    },
+    {
+      "package_id": 2,
+      "package_bbox": [
+        888.95,
+        803.33,
+        1222.95,
+        1055.27
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 84147.48,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 3,
+      "package_bbox": [
+        1962.95,
+        765.68,
+        2378.79,
+        1046.95
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 116962.71,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 6,
+      "package_bbox": [
+        1465.71,
+        850.71,
+        1702.25,
+        1019.46
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 39915.51,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 7,
+      "package_bbox": [
+        532.15,
+        845.37,
+        701.9,
+        994.5
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 25314.73,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 8,
+      "package_bbox": [
+        1262.81,
+        407.26,
+        1491.48,
+        629.25
+      ],
+      "package_confidence": 1.0,
+      "package_area_px": 50761.18,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 10,
+      "package_bbox": [
+        768.81,
+        442.92,
+        1036.85,
+        622.39
+      ],
+      "package_confidence": 0.9999,
+      "package_area_px": 48104.92,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 11,
+      "package_bbox": [
+        409.63,
+        455.59,
+        589.69,
+        638.29
+      ],
+      "package_confidence": 0.9998,
+      "package_area_px": 32897.03,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 12,
+      "package_bbox": [
+        269.16,
+        877.58,
+        440.52,
+        1041.3
+      ],
+      "package_confidence": 0.9997,
+      "package_area_px": 28056.65,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    },
+    {
+      "package_id": 15,
+      "package_bbox": [
+        3.77,
+        760.79,
+        201.03,
+        1046.03
+      ],
+      "package_confidence": 0.9957,
+      "package_area_px": 56265.3,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    }
+  ]
+}

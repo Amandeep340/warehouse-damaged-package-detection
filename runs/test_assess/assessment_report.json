@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "source_image": "C:\\Users\\Amandeep\\.gemini\\antigravity\\brain\\79c90b60-5746-4171-8a24-dddb339c0fee\\.user_uploaded\\media_1795359187668_f5ca7a29.jpg",
+    "output_image": "runs\\test_assess\\assessed_media_1795359187668_f5ca7a29.jpg",
+    "inference_latency_ms": 3825.03,
+    "total_packages_detected": 1,
+    "breakdown": {
+      "PASS": 1,
+      "MINOR WEAR": 0,
+      "CRITICAL - DIVERT": 0
+    },
+    "diversion_rate_pct": 0.0
+  },
+  "packages": [
+    {
+      "package_id": 1,
+      "package_bbox": [
+        519.93,
+        43.64,
+        604.29,
+        121.37
+      ],
+      "package_confidence": 0.9737,
+      "package_area_px": 6556.52,
+      "dar_percent": 0.0,
+      "severity": "PASS",
+      "action": "ROUTE TO SORTING",
+      "color_hex": "#22B422",
+      "defect_count": 0,
+      "defects": []
+    }
+  ]
+}

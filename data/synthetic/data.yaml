@@ -1,0 +1,13 @@
+path: C:/Users/Amandeep/.gemini/antigravity/scratch/warehouse-package-damage-assessment/data/synthetic
+train: train/images
+val: valid/images
+test: test/images
+nc: 7
+names:
+- intact_package
+- damaged_package
+- torn
+- wrinkle
+- dented_box
+- crushed_corner
+- open_seam

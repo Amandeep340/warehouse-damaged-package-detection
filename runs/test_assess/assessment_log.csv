@@ -1,0 +1,2 @@
+package_id,severity,dar_percent,action,defect_count,defects,bbox_x1,bbox_y1,bbox_x2,bbox_y2
+1,PASS,0.0,ROUTE TO SORTING,0,,519.9334716796875,43.643436431884766,604.292236328125,121.36526489257812

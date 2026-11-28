@@ -1,0 +1,76 @@
+{
+  "model_weights": "runs\\detect\\runs\\train\\package_damage_v8s\\weights\\best.pt",
+  "dataset_yaml": "data/synthetic/data.yaml",
+  "split": "test",
+  "overall_metrics": {
+    "mAP@50": 0.0419,
+    "mAP@50-95": 0.0348,
+    "precision": 0.0351,
+    "recall": 0.36
+  },
+  "latency_profile": {
+    "preprocess_ms": 1.9,
+    "inference_ms": 104.62,
+    "postprocess_ms": 24.92,
+    "total_latency_ms_per_frame": 131.45,
+    "throughput_fps": 7.6
+  },
+  "per_class_metrics": [
+    {
+      "class_id": 0,
+      "class_name": "intact_package",
+      "precision": 0.0808,
+      "recall": 0.8,
+      "mAP50": 0.1101,
+      "mAP50_95": 0.0997
+    },
+    {
+      "class_id": 1,
+      "class_name": "damaged_package",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.0348
+    },
+    {
+      "class_id": 2,
+      "class_name": "torn",
+      "precision": 0.0945,
+      "recall": 1.0,
+      "mAP50": 0.0995,
+      "mAP50_95": 0.0348
+    },
+    {
+      "class_id": 3,
+      "class_name": "wrinkle",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.0
+    },
+    {
+      "class_id": 4,
+      "class_name": "dented_box",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.0742
+    },
+    {
+      "class_id": 5,
+      "class_name": "crushed_corner",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.0
+    },
+    {
+      "class_id": 6,
+      "class_name": "open_seam",
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.0
+    }
+  ]
+}
