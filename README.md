@@ -1,6 +1,5 @@
 #  Warehouse Package Detection and Damage Assessment
 **Industry Domain: Logistics & Supply Chain Automation**  
-**Course: Deep Learning | Semester V | Project-Based Evaluation**  
 **Student Implementation & Defense Dossier**
 
 ---
